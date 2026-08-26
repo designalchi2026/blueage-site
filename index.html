@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLUEAGE — Turn back the clock your birthday can't.</title>
+<meta name="description" content="BLUEAGE reads your body's true biological age in a single audit, then hands you the personal protocol to rewind it. Book your half-day longevity audit.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,560;0,9..144,650;1,9..144,450;1,9..144,560&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     HEADER
+     ============================================================ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="#top" class="logo-mark">
+      <img class="img-light" src="assets/logo-navy.png" alt="BLUEAGE">
+      <img class="img-dark" src="assets/logo-white.png" alt="BLUEAGE">
+    </a>
+    <nav class="nav-links">
+      <a href="#premise">The Premise</a>
+      <a href="#why-blue">Why Blue</a>
+      <a href="#audit">The Audit</a>
+      <a href="#how">How It Works</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/></svg>
+      </button>
+      <a href="#book" class="btn btn-primary">Book your audit</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">The longevity audit · back to the future of you</p>
+    <h1>Turn back the clock <em>your birthday</em> can't.</h1>
+    <p class="lede">Your calendar age only counts the years. Your biological age counts the toll. BLUEAGE reads your body's true age in a single audit — then hands you the map back to the energy you thought you'd left behind.</p>
+    <div class="hero-cta">
+      <a href="#book" class="btn btn-primary">Book your health audit</a>
+      <a href="#premise" class="btn-link">How can I be younger? ↓</a>
+    </div>
+    <p class="reassurance">Half-day audit &nbsp;·&nbsp; Limited launch slots &nbsp;·&nbsp; No referral needed</p>
+  </div>
+
+  <div class="dial-section">
+    <div class="dial-card reveal" id="dialCard">
+      <div class="dial-svg-wrap">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <linearGradient id="dialGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0077B6"/>
+              <stop offset="55%" stop-color="#00B4D8"/>
+              <stop offset="100%" stop-color="#90E0EF"/>
+            </linearGradient>
+          </defs>
+          <circle class="dial-track" cx="100" cy="100" r="88"/>
+          <circle class="dial-arc" id="dialArc" cx="100" cy="100" r="88"
+            stroke-dasharray="552.9" stroke-dashoffset="552.9"/>
+        </svg>
+        <div class="dial-center">
+          <span class="dial-true-age-label">Your true age</span>
+          <span class="dial-number" id="dialNumber">46</span>
+          <span class="dial-sub">biological years</span>
+        </div>
+      </div>
+      <div class="dial-meta">
+        <span class="dial-chip calendar">Calendar <span>46</span></span>
+        <span class="dial-chip delta" id="dialDelta">13 years younger</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker-outer">
+    <div class="ticker-track" id="tickerTrack">
+      <span>Okinawa <b>·</b> Sardinia <b>·</b> Ikaria <b>·</b> Nicoya <b>·</b> Loma Linda <b>·</b> Live younger, longer <b>·</b></span>
+      <span>Okinawa <b>·</b> Sardinia <b>·</b> Ikaria <b>·</b> Nicoya <b>·</b> Loma Linda <b>·</b> Live younger, longer <b>·</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     02 — THE PREMISE
+     ============================================================ -->
+<section class="premise" id="premise">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">The premise</p>
+      <h2>You have two ages. Only one is honest.</h2>
+    </div>
+    <p class="premise-intro reveal">Two people born on the same day can be a decade apart on the inside. One age is written on your passport. The other is written in your cells, your heart, your metabolism — and unlike the calendar, it moves both ways.</p>
+
+    <div class="premise-grid">
+      <div class="age-card calendar reveal">
+        <span class="tag">Calendar age</span>
+        <h3>The number you're given.</h3>
+        <p>It ticks up once a year, whether you like it or not. It knows nothing about how you sleep, how you move, or how strong your heart really is. You can't argue with it — and you can't change it.</p>
+        <div class="card-foot">→ Fixed. One direction only.</div>
+      </div>
+      <div class="premise-vs reveal">vs</div>
+      <div class="age-card biological reveal">
+        <span class="tag">Biological age</span>
+        <h3>The number you earn.</h3>
+        <p>How worn your body actually is, measured across dozens of markers. It can run ahead of your years — or behind them. This is the age that decides how you feel today, and it's the one BLUEAGE was built to reverse.</p>
+        <div class="card-foot">← This is the one we rewind.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     03 — WHY BLUE
+     ============================================================ -->
+<section class="why-blue" id="why-blue">
+  <div class="container">
+    <div class="why-blue-grid">
+      <div class="reveal">
+        <p class="eyebrow">Why "blue"</p>
+        <h2 style="font-size:clamp(26px,3.4vw,38px); margin-bottom:22px;">Named after the places where people forget to grow old.</h2>
+        <p>Blue Zones are the rare pockets of the planet where reaching 100 is ordinary — and where those years are lived strong, sharp and independent. Their secret was never a pill. It was their biology, quietly working in their favour. BLUEAGE brings that science to yours.</p>
+        <ul class="zone-list">
+          <li><span class="z-name">Okinawa</span><span class="z-country">Japan</span></li>
+          <li><span class="z-name">Sardinia</span><span class="z-country">Italy</span></li>
+          <li><span class="z-name">Ikaria</span><span class="z-country">Greece</span></li>
+          <li><span class="z-name">Nicoya</span><span class="z-country">Costa Rica</span></li>
+          <li><span class="z-name">Loma Linda</span><span class="z-country">California</span></li>
+        </ul>
+      </div>
+      <div class="pull-quote reveal">
+        <p>The goal was never to add years to your life. It was to add life to your years — and to give you back the ones age quietly took.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     04 — THE AUDIT
+     ============================================================ -->
+<section class="audit" id="audit">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">What you'll walk away with</p>
+      <h2>One audit. Your whole story.</h2>
+    </div>
+    <p class="audit-intro reveal">The BLUEAGE Audit is a deep, unhurried read of your biology — the picture your annual check-up never gives you. In a single visit, we turn "how old do I feel?" into a number you can actually move.</p>
+
+    <div class="audit-grid">
+      <div class="audit-card reveal">
+        <span class="num">01</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 3v9l6 3"/></svg></div>
+        <h3><span class="sub">Reveal</span>Your biological age.</h3>
+        <p>A precise read of how old your body really is, drawn from a broad panel of biomarkers — the headline number this whole campaign is about.</p>
+      </div>
+      <div class="audit-card reveal">
+        <span class="num">02</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.6c0 5-8.8 10.6-8.8 10.6S3.2 13.6 3.2 8.6a4.8 4.8 0 0 1 8.8-2.7 4.8 4.8 0 0 1 8.8 2.7Z"/><path d="M6 11h2.3l1.4-2.6L11.5 13l1.6-3.6L14 11h4"/></svg></div>
+        <h3><span class="sub">Heart &amp; metabolism</span>The engine room.</h3>
+        <p>Cardiovascular and metabolic health mapped early — catching the drift that shows up in bloodwork years before it shows up in how you feel.</p>
+      </div>
+      <div class="audit-card reveal">
+        <span class="num">03</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h2M18 12h2M6 12a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4Zm12 0a2.2 2.2 0 1 1 0-4.4 2.2 2.2 0 0 1 0 4.4ZM8 12h8"/></svg></div>
+        <h3><span class="sub">Strength &amp; fitness</span>How you move.</h3>
+        <p>Body composition, functional strength and cardio capacity — the measures that track how independent and energetic your next decades will be.</p>
+      </div>
+      <div class="audit-card reveal">
+        <span class="num">04</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 3a7 7 0 1 0 6.5 9.6A8 8 0 0 1 14.5 3Z"/></svg></div>
+        <h3><span class="sub">Inside signals</span>Hormones &amp; recovery.</h3>
+        <p>The quiet systems behind your sleep, mood, drive and recovery — read together, not in isolation, so nothing hides in a "normal" range.</p>
+      </div>
+      <div class="audit-card reveal">
+        <span class="num">05</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6" fill="currentColor"/></svg></div>
+        <h3><span class="sub">Root cause</span>Why, not just what.</h3>
+        <p>A clinician sits with you and connects the dots — translating a wall of results into the two or three things that actually matter for you.</p>
+      </div>
+      <div class="audit-card reveal">
+        <span class="num">06</span>
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3 6.5v13L9 17l6 2.5 6-2.5v-13L15 6.5 9 4Zm0 0v13m6-10.5v13"/></svg></div>
+        <h3><span class="sub">The map back</span>Your rewind protocol.</h3>
+        <p>A personal plan to bring your biological age down — specific, doable, and built around your life, not a generic wellness template.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     05 — HOW IT WORKS
+     ============================================================ -->
+<section class="how-it-works" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">The journey back</p>
+      <h2>Three steps to a younger number.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="step-num">01</div>
+        <h3>Book your slot.</h3>
+        <p>Reserve a place in the launch cohort in under a minute. Choose your city and a time that suits you. That's the hard part done.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">02</div>
+        <h3>Meet your real age.</h3>
+        <p>Come in for your half-day audit. You'll leave knowing the number that's been running your energy all along — and exactly why.</p>
+      </div>
+      <div class="step reveal">
+        <div class="step-num">03</div>
+        <h3>Rewind it.</h3>
+        <p>Follow your personal protocol and watch the number move. Re-test, and see the years come off — measured, not imagined.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     06 — EMOTIONAL PAYOFF
+     ============================================================ -->
+<section class="payoff" id="payoff">
+  <div class="container">
+    <div class="section-head center reveal">
+      <p class="eyebrow" style="justify-content:center;">Remember this?</p>
+      <h2>The version of you that took the stairs two at a time.</h2>
+    </div>
+    <p class="payoff-body reveal">Waking up already awake. Energy you never had to ration. A body that just… kept up. That person isn't gone — they're still in there, measurable, and closer than you think. The only question is how far back you'd like to go.</p>
+    <div class="chip-row reveal">
+      <span class="chip">Energy that lasts past 3pm</span>
+      <span class="chip">Sleep you actually feel</span>
+      <span class="chip">A mind that's sharp again</span>
+      <span class="chip">Recovery like you're 25</span>
+      <span class="chip">Fewer bad-body days</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     07 — SCARCITY
+     ============================================================ -->
+<section class="scarcity">
+  <div class="container reveal">
+    <h2>The first hundred time travelers.</h2>
+    <p>Our launch cohort is deliberately small so every audit gets the depth it deserves. Founding members lock in launch pricing and first access to their rewind protocol.</p>
+    <div class="counter-wrap">
+      <span id="slotsCounter">31</span>
+      <span class="counter-label">slots remaining</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     08 — BOOK / REGISTER
+     ============================================================ -->
+<section class="book" id="book">
+  <div class="container">
+    <div class="book-shell reveal">
+      <div class="book-side">
+        <div>
+          <p class="eyebrow">Book your audit</p>
+          <h2>Find your real age. Then go back in time.</h2>
+          <p>Reserve your slot in the BLUEAGE launch cohort. We'll confirm your city and time, and send you everything you need before your visit.</p>
+        </div>
+        <p class="form-note">Your data stays confidential and is used only to arrange your audit.</p>
+      </div>
+
+      <div class="book-form">
+        <form id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field full">
+              <label for="fname">Full name</label>
+              <input type="text" id="fname" name="Full Name" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label for="fage">Your age today</label>
+              <input type="number" id="fage" name="Age" min="18" max="100" required>
+            </div>
+            <div class="form-field">
+              <label for="fphone">Phone</label>
+              <input type="tel" id="fphone" name="Phone" required autocomplete="tel">
+            </div>
+            <div class="form-field full">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" name="Email" required autocomplete="email">
+            </div>
+            <div class="form-field">
+              <label for="fcity">Preferred city</label>
+              <select id="fcity" name="City" required>
+                <option value="" disabled selected>Choose a city</option>
+                <option>Mumbai</option>
+                <option>Bengaluru</option>
+                <option>Delhi NCR</option>
+                <option>Hyderabad</option>
+                <option>Chennai</option>
+                <option>Pune</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="ftime">Preferred time</label>
+              <select id="ftime" name="Preferred Time" required>
+                <option value="" disabled selected>Choose a time</option>
+                <option>Weekday morning</option>
+                <option>Weekday afternoon</option>
+                <option>Weekend morning</option>
+                <option>Weekend afternoon</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit" id="submitBtn">Reserve my slot →</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+
+        <div class="book-success" id="bookSuccess">
+          <div class="check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="26" height="26"><path d="M20 6 9 17l-5-5"/></svg>
+          </div>
+          <h3>Your slot is on hold.</h3>
+          <p>Welcome to the cohort. Check your inbox — your journey back starts there.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="#top" class="logo-mark">
+          <img class="img-light" src="assets/logo-navy.png" alt="BLUEAGE" style="height:24px;">
+          <img class="img-dark" src="assets/logo-white.png" alt="BLUEAGE" style="height:24px;">
+        </a>
+        <p class="footer-tagline">BLUEAGE — blue for the blue zones. age for the metric.</p>
+      </div>
+      <div class="footer-nav">
+        <div>
+          <h4>Explore</h4>
+          <a href="#premise">The Premise</a>
+          <a href="#why-blue">Why Blue</a>
+          <a href="#audit">The Audit</a>
+        </div>
+        <div>
+          <h4>Get started</h4>
+          <a href="#how">How It Works</a>
+          <a href="#book">Book Your Audit</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p class="legal-copy">BLUEAGE is a preventive health audit for healthy adults. It measures biological age and supports healthspan; it is not a diagnosis or treatment for any medical condition.</p>
+      <p>© 2026 BLUEAGE.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   THEME: light / dark, persisted
+   ============================================================ */
+(function(){
+  const root = document.documentElement;
+  const saved = localStorage.getItem('blueage-theme');
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  root.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+
+  document.getElementById('themeToggle').addEventListener('click', function(){
+    const current = root.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('blueage-theme', next);
+  });
+})();
+
+/* ============================================================
+   NAV: mobile toggle
+   ============================================================ */
+(function(){
+  const header = document.getElementById('siteHeader');
+  const toggle = document.getElementById('navToggle');
+  toggle.addEventListener('click', function(){
+    header.classList.toggle('nav-open');
+  });
+  document.querySelectorAll('.nav-links a').forEach(a=>{
+    a.addEventListener('click', ()=> header.classList.remove('nav-open'));
+  });
+})();
+
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+(function(){
+  const els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ els.forEach(el=>el.classList.add('in-view')); return; }
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); }
+    });
+  }, {threshold:.15, rootMargin:'0px 0px -60px 0px'});
+  els.forEach(el=>io.observe(el));
+})();
+
+/* ============================================================
+   AGE DIAL — animates calendar age (46) rewinding to
+   biological age (33) once it scrolls into view
+   ============================================================ */
+(function(){
+  const CALENDAR_AGE = 46;
+  const BIO_AGE = 33;
+  const MAX_SCALE = 90; // full ring = 90 "years" of arc
+
+  const card = document.getElementById('dialCard');
+  const arc = document.getElementById('dialArc');
+  const numberEl = document.getElementById('dialNumber');
+  const CIRC = 2 * Math.PI * 88; // r=88
+
+  function arcOffsetForAge(age){
+    const fraction = Math.min(age / MAX_SCALE, 1);
+    return CIRC - (CIRC * fraction);
+  }
+
+  let played = false;
+  function playDial(){
+    if(played) return;
+    played = true;
+    card.classList.add('in-view');
+
+    // start the ring at calendar age length, then animate to biological age
+    arc.style.strokeDashoffset = arcOffsetForAge(CALENDAR_AGE);
+    requestAnimationFrame(()=>{
+      requestAnimationFrame(()=>{
+        arc.style.strokeDashoffset = arcOffsetForAge(BIO_AGE);
+      });
+    });
+
+    // count the center number down from calendar age to biological age
+    const duration = 1600;
+    const start = performance.now();
+    function tick(now){
+      const t = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const val = Math.round(CALENDAR_AGE - (CALENDAR_AGE - BIO_AGE) * eased);
+      numberEl.textContent = val;
+      if(t < 1) requestAnimationFrame(tick);
+      else numberEl.textContent = BIO_AGE;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  if(!('IntersectionObserver' in window)){
+    playDial();
+  } else {
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting) playDial(); });
+    }, {threshold:.4});
+    io.observe(card);
+  }
+})();
+
+/* ============================================================
+   SCARCITY COUNTER — gentle, believable drift downward
+   ============================================================ */
+(function(){
+  const el = document.getElementById('slotsCounter');
+  let value = 31;
+  const seenKey = 'blueage-slots-seen';
+  const stored = sessionStorage.getItem(seenKey);
+  if(stored){ el.textContent = stored; return; }
+  sessionStorage.setItem(seenKey, value);
+})();
+
+/* ============================================================
+   BOOKING FORM
+   → Submits to a Google Sheet via Apps Script Web App.
+   Set SHEET_ENDPOINT below to your deployed /exec URL.
+   Until then, entries are safely queued in the browser
+   (localStorage) so nothing is lost and the demo still works.
+   ============================================================ */
+(function(){
+  const SHEET_ENDPOINT = "https://script.google.com/a/macros/alchidesignstudio.com/s/AKfycbyBEU6F2162RvRCKL0TMf1EPpiCOy8nAZMaYsWZTwgyHfdCBGKDp2nLBiU1FSbux2zy/exec"; // <-- paste your Google Apps Script /exec URL here
+
+  const form = document.getElementById('bookingForm');
+  const status = document.getElementById('formStatus');
+  const success = document.getElementById('bookSuccess');
+  const submitBtn = document.getElementById('submitBtn');
+
+  form.addEventListener('submit', async function(e){
+    e.preventDefault();
+    status.textContent = '';
+    status.className = 'form-status';
+
+    const data = {
+      name: document.getElementById('fname').value.trim(),
+      age: document.getElementById('fage').value.trim(),
+      phone: document.getElementById('fphone').value.trim(),
+      email: document.getElementById('femail').value.trim(),
+      city: document.getElementById('fcity').value,
+      time: document.getElementById('ftime').value,
+      submittedAt: new Date().toISOString()
+    };
+
+    if(!data.name || !data.age || !data.phone || !data.email || !data.city || !data.time){
+      status.textContent = 'Please fill in every field before reserving your slot.';
+      status.className = 'form-status error';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)){
+      status.textContent = 'Please enter a valid email address.';
+      status.className = 'form-status error';
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Reserving…';
+
+    try{
+      if(SHEET_ENDPOINT){
+        await fetch(SHEET_ENDPOINT, {
+          method: 'POST',
+          mode: 'no-cors', // Apps Script web apps require no-cors from the browser
+          headers: {'Content-Type':'text/plain;charset=utf-8'},
+          body: JSON.stringify(data)
+        });
+      } else {
+        // Fallback queue — visible via localStorage until the sheet endpoint is connected
+        const queue = JSON.parse(localStorage.getItem('blueage-bookings') || '[]');
+        queue.push(data);
+        localStorage.setItem('blueage-bookings', JSON.stringify(queue));
+      }
+
+      form.style.display = 'none';
+      success.classList.add('show');
+    } catch(err){
+      status.textContent = "Something went wrong — please try again in a moment.";
+      status.className = 'form-status error';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Reserve my slot →';
+    }
+  });
+})();
+</script>
+</body>
+</html>
